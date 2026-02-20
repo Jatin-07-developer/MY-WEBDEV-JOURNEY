@@ -1,0 +1,117 @@
+    html {
+        background-image: url(images/photo-1542831371-29b0f74f9713.avif);
+        background-size: contain;
+        background-blend-mode: darken;
+    }
+
+    h1 {
+        top: 0px;
+        text-decoration: double;
+        padding: 10px;
+        border: 5px solid rgb(255, 251, 0);
+        margin: 50px;
+        box-shadow: 5px 5px 5px rgb(117, 117, 117);
+        font-family: cursive;
+        text-align: center;
+        cursor: pointer;
+    }
+
+    h2 {
+        top: 0px;
+        padding: 10px;
+        border: 5px solid rgb(255, 251, 0);
+        margin: 50px;
+        font-family: cursive;
+        font-size: 30px;
+        text-transform: capitalize;
+        text-decoration: color(srgb rgb(0, 0, 0) rgb(0, 0, 0) rgb(0, 0, 0));
+        text-decoration-thickness: 5px;
+        box-shadow: 5px 5px 5px rgb(117, 117, 117);
+        text-align: center;
+        cursor: pointer;
+    }
+
+    p {
+        padding: 0px;
+        margin: 5px;
+    }
+
+    .paragraph {
+        color: aliceblue;
+        text-align: center;
+        padding: 4px;
+        font-size: 20px;
+        font-family: cursive;
+    }
+
+    NAV OL LI {
+        list-style-type: "😁";
+        background-color: yellow;
+        list-style-position: inside;
+        width: 850px;
+        border: 2px solid black;
+        font-family: cursive;
+    }
+
+    span {
+        font-weight: bolder;
+    }
+
+    table, tr, td, th {
+        margin-left: 35%;
+        font-weight: bolder;
+        color: white;
+        border: 2px solid white;
+        border-collapse: collapse;
+        width: 30%;     
+    }
+
+    th {
+        height: 40px;
+        background-color: rgb(105, 155, 255);
+        color: black;
+        border: 2px solid rgb(105, 155, 255);
+        text-align: center;
+    }
+
+    td {
+        height: 30px;
+        color: black;
+        background-color: aqua;
+        border: 2px solid aqua;
+        text-align: center;
+    }
+    
+    .scale {
+      transform: scale(1.25, 1.25);
+      transition: transform 0.05s 25s;
+    }
+
+    h1:hover {
+        transform: scale(1, 1);
+    }
+
+    td:hover {
+        background-color: rgb(0, 85, 255);
+        color: aliceblue;
+        transform: scale(1.25, 1.25);
+    }
+
+    .scale {
+        transform: scale(1.25, 1.25);
+        transition: transform 0.05s cubic-bezier(5, 0.2, 0.2, 5);
+    }
+    
+    a {
+        display: inline-block;
+        margin-left: 41.7%;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        transform: scale(1.25 , 1.25);
+        transition-property: transform;
+        transition-duration: 1s;
+        transition-timing-function: cubic-bezier(5, 0.2, 0.2, 5);
+        transition-delay: 0s;
+    }
+
+
